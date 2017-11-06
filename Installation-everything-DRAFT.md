@@ -18,13 +18,15 @@ source ~/.zshrc
 
 ## rutracker-cli (a-x- forked)
 and rutracker-api
-~/.config/rutracker-cli/config.json
+
+`~/.config/rutracker-cli/config.json`:
+```json
 {
   "downloadPath": "/home/pi/Downloads",
   "username": "login",
   "password": "psswd"
 }
-
+```
 
 ### setup wiringpi
 git clone git://git.drogon.net/wiringPi

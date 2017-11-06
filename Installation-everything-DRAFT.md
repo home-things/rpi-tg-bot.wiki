@@ -1,7 +1,7 @@
 # Smart Home
 
 ## Setup
-```
+```bash
 sudo apt-get update && sudo apt-get dist-upgrade && sudo apt-get upgrade
 sudo apt-get -y install git vim zsh tree vlc mplayer omxplayer httpie htop
 

@@ -29,9 +29,11 @@ and rutracker-api
 ```
 
 ### setup wiringpi
+```bash
 git clone git://git.drogon.net/wiringPi
 cd wiringPi
 ./build
+```
 
 ### setup AirPlay (iPhone stream)
 ```
@@ -107,14 +109,14 @@ ctl.!default {
 ### setup tg-cli
 
 
-> https://github.com/vysheng/tg
-> https://github.com/vysheng/tg/issues/781
-> https://github.com/vysheng/tg/issues/1339
-> https://github.com/vysheng/tg/issues/1189
+> https://github.com/vysheng/tg <br/>
+> https://github.com/vysheng/tg/issues/781 <br/>
+> https://github.com/vysheng/tg/issues/1339 <br/>
+> https://github.com/vysheng/tg/issues/1189 <br/>
+> https://github.com/vysheng/tg <br/>
+> https://github.com/a-x-/tgl/ <br/>
 
-```
-https://github.com/vysheng/tg
-https://github.com/a-x-/tgl/
+```bash
 sudo apt-get install libreadline-dev libconfig-dev libssl-dev lua5.2 liblua5.2-dev libevent-dev libjansson-dev libpython-dev make
 git clone --recursive https://github.com/vysheng/tg.git && cd tg
 cd tgl

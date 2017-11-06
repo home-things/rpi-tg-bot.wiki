@@ -173,3 +173,43 @@ youtube to raspberry chrom* extension
 
 ## esp docs
 doc GPIO0 к GND при загрузке нового firmware
+
+
+## crontab
+```
+
+PATH=$PATH:/home/pi/n/bin/:/usr/bin/:/usr/local/bin/:/home/pi/bin
+# m h  dom mon dow   command
+
+#@reboot /home/pi/bin/reboot-job
+#29 09  *  *   *     cd /home/pi/bin/megapolisfm-itunes-tracks-uris/; ./job > log # cvlc -I http --http-port 43822 last-tracks.list
+
+#28  9 *   *   *     get-weather | jq '"Погода: \(.description), \(.temp | floor) градусов"' | tts
+#59 11 *   *   *     get-weather | jq '"Погода: \(.description), \(.temp | floor) градусов"' | tts
+#00  1 *   *   *     light 0
+#30  9 *   *   *     light 1
+#00 12 *   *   *     light 0
+#30 21 *   *   *     light 1
+
+#40 11 *   *   *     mpg321 /home/pi/Maroon5-SundayMorning.mp3
+
+ 30 09 *   *   *     vol  80 louder
+ 00 10 *   *   *     vol  90 louder
+ 30 10 *   *   *     vol 100 louder
+ 00 23 *   *   *     vol  90 quieter
+ 00  1 *   *   *     vol  80 quieter
+ 00  2 *   *   *     vol  70 quieter
+
+#@reboot telegram-cli -s /home/pi/tg/action.lua
+
+
+
+sudo
+
+
+
+# m h  dom mon dow   command
+#@reboot mount -t ext4 /dev/sda1 /mnt/ehdd                              #mount hdd
+#@reboot /usr/local/bin/gpio -1 mode 22 out;light 1                     #light on
+##@reboot /home/pi/wait-light-button/wait-light-button                  #button light control
+```

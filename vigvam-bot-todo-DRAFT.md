@@ -16,3 +16,7 @@
 * fix presense / router repeater
 	* openwrt https://gist.github.com/boube/7a4ca061fd3f29d940ee
 	* http://help-wifi.com/tp-link/nastrojka-routera-tp-link-v-rezhime-mosta-wds-soedinyaem-dva-routera-po-wi-fi/
+
+
+## платформа
+* http://hobbyquaker.github.io/ccu.io

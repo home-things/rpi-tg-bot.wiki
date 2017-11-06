@@ -1,0 +1,171 @@
+# Smart Home
+
+## Setup
+```
+sudo apt-get update && sudo apt-get dist-upgrade && sudo apt-get upgrade
+sudo apt-get -y install git vim zsh tree vlc mplayer omxplayer httpie htop
+
+# TODO: zsh
+
+git clone git@github.com:a-x-/.files.git # TODO
+
+# node&npm
+curl -L https://git.io/n-install | bash
+source ~/.zshrc
+
+# TODO everything else
+```
+
+## rutracker-cli (a-x- forked)
+and rutracker-api
+~/.config/rutracker-cli/config.json
+{
+  "downloadPath": "/home/pi/Downloads",
+  "username": "_alekkk____",
+  "password": "secyrLRT2011alU"
+}
+
+
+### setup wiringpi
+git clone git://git.drogon.net/wiringPi
+cd wiringPi
+./build
+
+### setup AirPlay (iPhone stream)
+```
+cd ~/services
+git clone https://github.com/mikebrady/shairport-sync.git
+cd shairport-sync
+sudo apt-get install -y build-essential git xmltoman \
+autoconf automake libtool libdaemon-dev libpopt-dev libconfig-dev \
+libasound2-dev \
+avahi-daemon libavahi-client-dev \
+libssl-dev \
+libsoxr-dev
+autoreconf -i -f
+./configure --with-alsa  --sysconfdir=/etc --with-avahi --with-ssl=openssl --with-metadata --with-soxr --with-systemd
+make
+sudo make install
+sudo systemctl enable shairport-sync
+```
+##### improve audio on rpi3, fix shairport rpi over wi-fi
+> doc: https://github.com/mikebrady/shairport-sync/issues/525
+
+```
+rpi-update
+echo audio_pwm_mode=2 >> /boot/config.txt
+amixer cset numid=3 1
+# uncomment into shairport-sync.conf
+#	  volume_range_db = 30
+# add into /etc/network/interfaces after line iface wlan0 inet
+#   wireless-power off
+```
+
+##### fix something
+> https://adventuresandwhathaveyou.wordpress.com/2013/09/02/airplay-mirroring-on-raspberry-pi-with-rplay/ <br/>
+> https://kropochev.com/?go=all/airplay-and-raspberry-pi/
+
+```
+/etc/shairport-sync.conf
+general = {
+	volume_range_db = 40 ;
+	volume_max_db = 3.0 ;
+}
+```
+
+
+### setup HomeKIT (Siri light)
+```
+cd ~/services
+git clone git@github.com:a-x-/HAP-NodeJS.git
+cd HAP-NodeJS
+sudo apt-get install -y libavahi-compat-libdnssd-dev
+npm i
+```
+
+### setup hifiberry dac+
+> doc: https://support.hifiberry.com/hc/en-us/articles/205377651-Configuring-Linux-4-x-or-higher
+
+in /boot/config.txt:
+		1. Comment the line `dtparam=audio=on`
+		2. Add `dtoverlay=hifiberry-dacplus`
+
+create /etc/asound.conf:
+```
+pcm.!default  {
+ type hw card 0
+}
+ctl.!default {
+ type hw card 0
+}
+```
+
+### setup snapcast (sync play)
+
+### setup tg-cli
+
+
+> https://github.com/vysheng/tg
+> https://github.com/vysheng/tg/issues/781
+> https://github.com/vysheng/tg/issues/1339
+> https://github.com/vysheng/tg/issues/1189
+
+```
+https://github.com/vysheng/tg
+https://github.com/a-x-/tgl/
+sudo apt-get install libreadline-dev libconfig-dev libssl-dev lua5.2 liblua5.2-dev libevent-dev libjansson-dev libpython-dev make
+git clone --recursive https://github.com/vysheng/tg.git && cd tg
+cd tgl
+git remote set-url origin  git@github.com:a-x-/tgl.git
+git fetch && git checkout patch-1
+cd ..
+./configure && make
+ln -s ~/services/tg/bin/telegram-cli ~/bin
+sudo mkdir -p /etc/telegram-cli
+sudo cp tg-server.pub /etc/telegram-cli/server.pub
+
+telegram-cli -W
+```
+
+
+
+
+----
+
+# todo/fix later
+
+
+## arduino autonomous light
+* /Users/mxtnr/xp/arduino/arduino-light-control
+* /Users/mxtnr/Library/Mobile Documents/com~apple~CloudDocs/arduino/CH34x_Install_V1.4.pkg
+* Arduino.app
+
+## arduino light + wifi
+https://www.arduino.cc/en/Tutorial/ReadASCIIString
+http://dalpix.com/blog/connecting-your-arduino-wifi-esp-8266-module
+https://geektimes.ru/post/255594/
+Понижение напряжения
+	http://shemu.ru/raznoe/504-ams1117 — 5 >> 3.3
+
+## light button
+http://www.cl.cam.ac.uk/~db434/raspi/downloads/
+http://www.cl.cam.ac.uk/~db434/raspi/buttons_and_switches/
+http://wiringpi.com/reference/priority-interrupts-and-threads/
+
+## youtube cli
+http://www.armlinux.ru/смотрим-youtube-из-командной-строки/
+https://github.com/0xPr0xy/youtube-cli
+mps-youtube
+
+
+## платформа
+* http://hobbyquaker.github.io/ccu.io
+
+## youtube
+youtube-dl
+youtube to raspberry chrom* extension
+
+## kodi media center
+
+## esp docs
+doc GPIO0 к GND при загрузке нового firmware

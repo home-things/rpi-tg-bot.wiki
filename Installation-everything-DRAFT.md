@@ -21,8 +21,8 @@ and rutracker-api
 ~/.config/rutracker-cli/config.json
 {
   "downloadPath": "/home/pi/Downloads",
-  "username": "_alekkk____",
-  "password": "secyrLRT2011alU"
+  "username": "login",
+  "password": "psswd"
 }
 
 

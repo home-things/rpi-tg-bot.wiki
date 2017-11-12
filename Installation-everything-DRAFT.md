@@ -108,7 +108,7 @@ ctl.!default {
 
 ### setup tg-cli
 
-
+> active fork: https://github.com/vysheng/tg/issues/1435#issuecomment-343691245 <br/>
 > https://github.com/vysheng/tg <br/>
 > https://github.com/vysheng/tg/issues/781 <br/>
 > https://github.com/vysheng/tg/issues/1339 <br/>

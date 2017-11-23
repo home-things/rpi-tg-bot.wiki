@@ -105,6 +105,7 @@ ctl.!default {
 ```
 
 ### setup snapcast (sync play)
+1. install
 ```
 mkdir -p ~/services/snapcast/installation
 cd ~/services/snapcast/installation
@@ -115,7 +116,9 @@ sudo dpkg -i snapclient_0.12.0_armhf.deb
 sudo apt-get -f install # deps
 ```
 
-next config: https://github.com/badaix/snapcast#configuration
+2. (optional) config: https://github.com/badaix/snapcast#configuration
+3. connect with player: https://github.com/badaix/snapcast/blob/master/doc/player_setup.md#mplayer
+4. connect another rpis
 
 ### setup tg-cli
 

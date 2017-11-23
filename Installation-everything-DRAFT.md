@@ -105,6 +105,17 @@ ctl.!default {
 ```
 
 ### setup snapcast (sync play)
+```
+mkdir -p ~/services/snapcast/installation
+cd ~/services/snapcast/installation
+wget https://github.com/badaix/snapcast/releases/download/v0.12.0/snapserver_0.12.0_armhf.deb
+wget https://github.com/badaix/snapcast/releases/download/v0.12.0/snapclient_0.12.0_armhf.deb
+sudo dpkg -i snapserver_0.12.0_armhf.deb
+sudo dpkg -i snapclient_0.12.0_armhf.deb
+sudo apt-get -f install # deps
+```
+
+next config: https://github.com/badaix/snapcast#configuration
 
 ### setup tg-cli
 

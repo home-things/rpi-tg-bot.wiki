@@ -153,6 +153,10 @@ telegram-cli -W
 `~/.config/deluge/core.conf`
 `/var/lib/deluged/config/core.conf`
 
+wtf
+
+http://dev.deluge-torrent.org/wiki/UserGuide/Service/systemd
+
 _🚧 todo_
 
 ### Kodi

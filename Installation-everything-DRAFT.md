@@ -158,6 +158,8 @@ wtf
 http://dev.deluge-torrent.org/wiki/Installing/Source
 http://dev.deluge-torrent.org/wiki/UserGuide/Service/systemd
 
+https://github.com/deluge-torrent/deluge
+
 _🚧 todo_
 
 ### Kodi

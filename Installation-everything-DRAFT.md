@@ -151,6 +151,7 @@ telegram-cli -W
 ### deluge torrent client
 
 `~/.config/deluge/core.conf`
+`/var/lib/deluged/config/core.conf`
 
 _🚧 todo_
 

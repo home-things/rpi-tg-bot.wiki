@@ -152,9 +152,15 @@ telegram-cli -W
 
 `~/.config/deluge/core.conf`
 
-### kodi
+_🚧 todo_
 
-### `~/services`, `~/bin`
+### Kodi
+
+_🚧 todo_
+
+### ~/services, ~/bin
+
+_🚧 todo_
 
 ----
 

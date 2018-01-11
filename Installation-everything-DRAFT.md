@@ -16,7 +16,7 @@ source ~/.zshrc
 # TODO everything else
 ```
 
-## rutracker-cli (a-x- forked)
+### rutracker-cli (a-x- forked)
 and rutracker-api
 
 `~/.config/rutracker-cli/config.json`:
@@ -146,7 +146,15 @@ telegram-cli -W
 ```
 
 
+## Setup Rpi3
 
+### deluge torrent client
+
+`~/.config/deluge/core.conf`
+
+### kodi
+
+### `~/services`, `~/bin`
 
 ----
 

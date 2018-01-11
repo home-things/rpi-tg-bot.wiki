@@ -155,6 +155,7 @@ telegram-cli -W
 
 wtf
 
+http://dev.deluge-torrent.org/wiki/Installing/Source
 http://dev.deluge-torrent.org/wiki/UserGuide/Service/systemd
 
 _🚧 todo_

@@ -168,6 +168,8 @@ _🚧 todo_
 
 ### ~/services, ~/bin
 
+`git clone git@github.com:a-x-/rpi-bin.git ~/bin` ([repo](https://github.com/a-x-/rpi-bin))
+
 _🚧 todo_
 
 ----

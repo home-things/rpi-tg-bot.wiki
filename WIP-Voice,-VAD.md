@@ -1,0 +1,1 @@
+Possibly good mic: $35 https://www.amazon.com/USB-2-0-Microphone-Recognition-Software/%20dp/B008CNZOJY/ref=sr_1_1?s=electronics

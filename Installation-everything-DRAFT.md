@@ -54,8 +54,8 @@ sudo systemctl enable shairport-sync
 ```
 
 ##### apply conf
-`curl 'https://gist.githubusercontent.com/a-x-/a8edb8210
-5cfd5019021f4a60bcb1e8d/raw/9bcc31891e9afbb9ddfaa9d1fd554300533e2c4d/shairport-sync.conf' | sudo cat - > /etc/shairport-sync.conf`
+`sudo wget 'https://gist.githubusercontent.com/a-x-/a8edb8210
+5cfd5019021f4a60bcb1e8d/raw/9bcc31891e9afbb9ddfaa9d1fd554300533e2c4d/shairport-sync.conf' -O /etc/shairport-sync.conf`
 
 
 

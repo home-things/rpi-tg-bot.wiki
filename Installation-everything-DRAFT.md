@@ -51,6 +51,10 @@ autoreconf -i -f
 make
 sudo make install
 sudo systemctl enable shairport-sync
+
+apply conf:
+`curl -qO- https://gist.githubusercontent.com/a-x-/a8edb82105cfd5019021f4a60bcb1e8d/raw/9bcc31891e9afbb9ddfaa9d1fd554300533e2c4d/shairport-sync.conf | sudo cat - > /etc/shairport-sync.conf`
+
 ```
 ##### improve audio on rpi3, fix shairport rpi over wi-fi
 > doc: https://github.com/mikebrady/shairport-sync/issues/525

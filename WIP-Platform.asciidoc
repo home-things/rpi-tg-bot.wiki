@@ -1,2 +1,5 @@
 - [mozilla iot ThingsGateway, w3c iot](https://techcrunch.com/2018/02/06/mozilla-announces-an-open-framework-for-the-internet-of-things/)
 - platformio
+- [Gladys](https://github.com/GladysProject/Gladys)
+- [home-assistant](https://github.com/home-assistant/home-assistant)
+- http://hobbyquaker.github.io/ccu.io

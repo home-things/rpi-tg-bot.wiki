@@ -3,3 +3,7 @@
 - [Gladys](https://github.com/GladysProject/Gladys)
 - [home-assistant](https://github.com/home-assistant/home-assistant)
 - http://hobbyquaker.github.io/ccu.io
+
+
+## Alternative smart devices 
+https://www.smartthings.com/getting-started

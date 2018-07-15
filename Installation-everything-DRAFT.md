@@ -1,3 +1,6 @@
+### [➞ Notion](https://www.notion.so/mxtnr/8db72c9f45ac4a3eb499dc603bc7cd04)
+
+<!--
 # Smart Home
 
 ## Setup
@@ -262,3 +265,4 @@ sudo
 #@reboot /usr/local/bin/gpio -1 mode 22 out;light 1                     #light on
 ##@reboot /home/pi/wait-light-button/wait-light-button                  #button light control
 ```
+-->

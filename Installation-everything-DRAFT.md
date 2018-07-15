@@ -12,6 +12,7 @@ git clone git@github.com:a-x-/.files.git # TODO
 # node&npm
 curl -L https://git.io/n-install | bash
 source ~/.zshrc
+n 9 && npm i -g npm
 
 # TODO everything else
 ```

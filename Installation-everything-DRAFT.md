@@ -7,7 +7,9 @@ sudo apt-get -y install git vim zsh tree vlc mplayer omxplayer httpie htop
 
 # TODO: zsh
 
-git clone git@github.com:a-x-/.files.git # TODO
+cd ~
+git clone git@github.com:a-x-/.files.git
+# TODO
 
 # node&npm
 curl -L https://git.io/n-install | bash

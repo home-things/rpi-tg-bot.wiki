@@ -1,4 +1,4 @@
-### [➞ Notion](https://www.notion.so/mxtnr/8db72c9f45ac4a3eb499dc603bc7cd04)
+### [➞ Notion: SmartHome](https://www.notion.so/mxtnr/8db72c9f45ac4a3eb499dc603bc7cd04)
 
 <!--
 # Smart Home
